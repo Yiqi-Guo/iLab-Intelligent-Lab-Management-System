@@ -1,0 +1,39 @@
+<!--pages/maintainer/maintainItemInfo/maintainItemInfo.wxml-->
+<view class="header">报修详情</view>
+<view >
+    <van-cell-group inset>
+  <van-cell title="标题" value="{{item.title}}" />
+  <van-cell title="故障类别" value="{{item.prob_type}}"/>
+  <van-cell title="机器编号" value="{{item.seat}}"/>
+  <van-cell title="地点" value="{{item.building}} {{item.no}}"/>
+  <van-cell title="报修时间" value="{{item.reportTime}}"/>
+  <van-cell wx:if="{{item.completeTime}}"  title="维修完成时间" value="{{item.completeTime}}"/>
+  <van-cell title="报修人学/工号" value="{{item.account}}" label="" />
+  <van-cell title="问题详述" value="{{item.description}}"/>
+<!-- 故障照片 -->
+</van-cell-group>
+    <van-image wx:if="{{item.prob_img!=''}}"
+    class="prob_img"
+  width="10rem"
+  height="10rem"
+  fit="contain"
+  src="{{item.prob_img}}"
+/>
+</view>
+<view class="myButton" wx:if="{{item.status==1}}" >
+<van-button type="primary"  block bindtap="acceptMaintain">
+我来维修
+</van-button>
+</view>
+<view   wx:if="{{item.status==2 && item.maintainer_account==account}}" style="display: flex;">
+<van-button  class="myButton2" size="large" type="danger"  bindtap="cancelMaintain">
+放弃维修</van-button>
+<van-button class="myButton2" size="large" type="info"  bindtap="completeMaintain">
+完成维修</van-button>
+</view>
+<view class="myButton" wx:if="{{item.status==3}}">
+<van-button  disabled="true" type="info"  block>
+审核中
+</van-button>
+</view>
+<van-toast id="van-toast" />

@@ -1,0 +1,50 @@
+<!--pages/user/query/index.wxml-->
+<view class="header">预约查询</view>
+<view class="mycontainer">
+	<van-dropdown-menu>
+		<van-dropdown-item value="{{ value1 }}" options="{{ options1 }}" bind:change="typeChange" />
+		<van-dropdown-item id="item" title="筛选" change="StateChange">
+			<van-cell title="{{ states[1] }}">
+				<van-switch slot="right-icon" size="24px" style="height: 26px" checked="{{ switchState[1] }}" active-color="#40de5a" bind:change="onSwitch1Change"/>
+			</van-cell>
+			<van-cell title="{{ states[2] }}">
+				<van-switch slot="right-icon" size="24px" style="height: 26px" checked="{{ switchState[2] }}" active-color="#40de5a" bind:change="onSwitch2Change"/>
+			</van-cell>
+			<van-cell title="{{ states[3] }}">
+				<van-switch slot="right-icon" size="24px" style="height: 26px" checked="{{ switchState[3] }}" active-color="#40de5a" bind:change="onSwitch3Change"/>
+			</van-cell>
+			<van-cell title="{{ states[4] }}">
+				<van-switch slot="right-icon" size="24px" style="height: 26px" checked="{{ switchState[4] }}" active-color="#40de5a" bind:change="onSwitch4Change"/>
+			</van-cell>
+			
+			<view style="padding: 5px 16px;">
+				<van-button type="danger" block round bind:click="onConfirm">
+					确认
+				</van-button>
+			</view>
+		</van-dropdown-item>
+	</van-dropdown-menu>
+
+	<view class="Recordeouter">
+		<view wx:if="{{reservations.length==0}}">
+			<van-empty description="空空如也" />
+		</view>
+		<view wx:else>
+			<view wx:for="{{reservations}}" wx:key="index">
+				<van-cell-group inset clickable="true">
+					<van-cell icon="location-o" title="{{item.building + item.no}}" value="{{item.reserve_state}}" label="{{value1==0?item.date+' '+item.seat+'座':item.date}}" custom-class="pclass" data-id="{{item._id}}" data-s="{{item.reserve_state}}"bind:click="cancelBook" />
+					<van-cell icon='underway-o' title="时间" value="{{columns[item.time]}}" data-id="{{item._id}}" data-s="{{item.reserve_state}}" bind:click="cancelBook" />
+				</van-cell-group>
+				<view style="height: 20rpx;"></view>
+			</view>
+			
+		</view>
+	</view>
+	<view class="btn_outer">
+		<van-button type="primary" size="small" bindtap="minusChange">上一页</van-button>
+		<text class="btn_input">{{currentPage}}</text>
+		<van-button type="primary" size="small" bindtap="plusChange">下一页</van-button>
+    </view>
+</view>
+<van-dialog id="van-dialog" bind:cancel="dialogCancel" />
+<van-toast id="van-toast" />

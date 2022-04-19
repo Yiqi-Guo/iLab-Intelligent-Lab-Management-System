@@ -1,0 +1,21 @@
+<import src="../../../template/userInfoTemp/userInfoTemp"/>
+<view class="top"></view>
+<view class="content">
+    <view class="tips">
+        <text>删除用户</text>
+	</view>
+	
+    <view>
+        <view class="session">
+            <view class="sessoin-tit">账号</view>
+            <input class="session-val" type="number" bindchange="inputChange"/>
+        </view>
+		<button class="myBtn" bindtap="getUser">查	询</button>
+		<text class="searchTip">查询后长按删除</text>
+	</view>
+</view>
+<view wx:if="{{getState}}" class="userInfo" bindlongpress="deleteUser">
+	<template is="userInfoTemp" data="{{...user}}"></template>
+</view>
+
+

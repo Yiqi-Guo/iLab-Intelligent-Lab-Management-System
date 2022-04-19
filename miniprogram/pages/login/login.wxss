@@ -1,0 +1,48 @@
+/* pages/login/login.wxss */
+.container {
+	height: 100%;
+}
+
+.logo {
+	border-top: 1px #f2f2f2 solid;
+	padding: 100rpx 40rpx 50rpx;
+	text-align: center;
+}
+
+.logo image {
+	width: 400rpx;
+	height: 220rpx;
+}
+
+.login-txt {
+	background: #fff2e9;
+	font-size: 24rpx;
+	text-align: center;
+	color: #333;
+	padding: 15rpx;
+	margin-bottom: 20rpx;
+	margin-left: 40rpx;
+	margin-right: 40rpx;
+}
+
+.login-btn {
+	background: #ec6238;
+	border: 0;
+	color: #fff;
+	font-size: 30rpx;
+	padding: 15rpx;
+	margin: 60rpx 5rpx 10rpx 5rpx;
+}
+
+.forget-reg {
+	display: flex;
+	flex-flow: row nowrap;
+	justify-content: space-between;
+	font-size: 24rpx;
+	color: #ec6238;
+	margin: 0 30rpx;
+}
+
+.navigator-hover {
+	color:springgreen;
+}

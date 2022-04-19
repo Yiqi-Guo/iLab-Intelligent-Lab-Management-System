@@ -1,0 +1,28 @@
+<!--pages/userInfoTemp/userInfoTemp.wxml-->
+<template name="userInfoTemp">
+	<view class="item">
+		<text class="name">{{name}}</text>
+		<text class="class"> {{class}}</text>
+		<view class="detail">
+			<view>
+				<text>账号:</text>
+				<text>{{account}}</text>
+			</view>
+			<text class="registered" wx:if="{{register}}">已注册</text>
+			<text class="registered" wx:else>未注册</text>
+		</view>
+	</view>
+</template>
+
+<template name="blackInfoTemp">
+	<view class="item">
+		<text class="name">{{name}}</text>
+		<text class="class"> {{class}}</text>
+		<view class="detail">
+			<view>
+				<text>原因：</text>
+				<text>{{reason}}</text>
+			</view>
+		</view>
+	</view>
+</template>

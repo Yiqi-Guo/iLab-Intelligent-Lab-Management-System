@@ -1,0 +1,61 @@
+/* pages/manager/index.wxss */
+
+/* 最新公告模块 */
+.notice{background-color:		#b0c4ded3; padding:10rpx 0 10rpx;}
+.mycontainer{
+  padding: 0 26rpx;
+  box-sizing: border-box;
+}
+
+
+
+
+.pubTitle{display:flex;justify-content: space-between; height: 60rpx; align-items: center;}
+.pubTitle .text{padding-left:20rpx;font-size: 35rpx;height: 100%; position: relative;}
+.pubTitle .text::before{display: block;width:10rpx; height: 35rpx; background-color: tomato; content: ""; position:absolute;left:0;top:50%;margin-top: -25rpx;}
+
+
+.banner {width:100%;height: 295rpx; }
+.banner swiper{height: 100%;width: 100%;}
+.banner image{width: 100%;height: 295rpx;}
+
+.functions {padding:15rpx 0; display:flex; flex-direction:row; justify-content:space-around;align-items:stretch;}
+.funCon{background-color: #a2c8d4; border-radius: 20rpx;}
+.functions .box{padding: 10px;text-align: center;}
+.functions .box image{width: 100rpx;height: 100rpx;}
+.functions .box .tag{font-size: 28rpx;}
+
+.footer{padding:20rpx 0;background: #f2f2f2;text-align: center;}
+.footer .img{width:80rpx}
+.footer .text{font-size: 25rpx;color: #666;}
+
+
+page {
+    background-color: white;
+  }
+
+  .list-nav {
+    height: 120rpx;
+    line-height: 120rpx;
+    padding: 10px;
+  }
+
+  .list-nav text {
+    margin-left: 50rpx;
+  }
+  
+  .list-nav view {
+    margin-left: 280rpx;
+  }
+
+  .icon {
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-top: 35rpx;
+    width: 50rpx;
+    height: 50rpx;
+  }
+
+  .column:last-child {
+    margin-bottom: 10px;
+  }

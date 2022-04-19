@@ -1,0 +1,199 @@
+<!--index.wxml-->
+<import src="../../template/labInfoTemp/labInfoTemp"/>
+<scroll-view scroll-y="true" style="height: 1500rpx;">
+    <view class="banner">
+        <swiper indicator-dots="true" indicator-color="rgba(255,255,255,0.5)" indicator-active-color="#fff" circular="true" autoplay="true" interval="4000">
+            <swiper-item>
+                <image src="cloud://cloud1-9gt3f8sg3eb9877c.636c-cloud1-9gt3f8sg3eb9877c-1308751575/banner/banner1~2.png"></image>
+            </swiper-item>
+            <swiper-item>
+                <image src="cloud://cloud1-9gt3f8sg3eb9877c.636c-cloud1-9gt3f8sg3eb9877c-1308751575/banner/banner1~1.png"></image>
+            </swiper-item>
+            <swiper-item>
+                <image src="cloud://cloud1-9gt3f8sg3eb9877c.636c-cloud1-9gt3f8sg3eb9877c-1308751575/banner/banner1~3.png"></image>
+            </swiper-item>
+        </swiper>
+    </view>
+
+    <view>
+        <!-- 标签栏 -->
+        <van-tabs class="nav-class">
+        <!-- 预约 -->
+        <van-tab title="预约" bind:click="bindViewTap">
+            <view class="outer">
+                <view class="reserveleft">
+                    <van-sidebar active-key="{{ slider_activeKey }}" bind:change="onChange" class="buildinglist">
+                        <view wx:for="{{buildings}}" wx:key="index">
+                            <van-sidebar-item title="{{item.name}}"/>
+                        </view>
+                    </van-sidebar>
+                </view>
+                <view style="display: flex;">
+                    <view class="verticleline"></view>
+                    <view>   
+                        <template is="buildingInfo" data="{{...buildings[buildingIndex]}}"></template>
+                            <scroll-view scroll-y="true" style="height: 918rpx;">
+                            <!-- 显示实验室 -->
+                            <view wx:for="{{labs}}" class="lab_outer" wx:key="index">
+                                <van-card
+                                    title="{{item.position}}{{item.no}}"
+                                    desc="{{item.description}}"
+                                    thumb="{{item.img}}">
+                                    <view slot="num" class="num-class">
+                                        <van-button size="mini" data-building="{{item.position}}" data-no="{{item.no}}" data-capacity="{{item.remain_capacity}}" data-lab_type="{{item.lab_type}}" bindtap="book">预约</van-button>
+                                    </view>
+                                    <view slot="price">
+                                        <text>容量：{{item.remain_capacity}}</text>
+                                    </view>
+                                    <view slot="tags">
+                                        <text wx:if="{{item.lab_type==0}}" style="color: #00DD00;">开放</text>
+                                        <text wx:if="{{item.lab_type==1}}"  style="color: #FF0000;">不开放</text>
+                                        <text wx:if="{{item.lab_state==0}}" style="color: #0066FF;">  可用</text>
+                                        <text wx:if="{{item.lab_state==1}}" style="color: #FF0000;">  不可用</text>
+                                    </view>
+                                </van-card>
+                            </view>
+                        
+                            <van-divider/>
+                            <view class="btn_outer">
+                                    <van-button type="primary" size="small" bindtap="minusChange">上一页</van-button>
+                                    <text class="btn_input">{{currentPage}}</text>
+                                    <van-button type="primary" size="small" bindtap="plusChange">下一页</van-button>
+                            </view>
+                            </scroll-view>   
+                    </view>   
+                </view>
+            </view>
+        </van-tab>
+<!-- ====================================================== -->         
+            <!-- 报修 -->
+<van-tab title="报修" bind:click="bindViewTap">
+
+    <view class="maintenanceForm" >
+        <view class="formTitle">报修单</view>
+        <form bindsubmit="addFunction" bindreset="reset">
+                <!-- bindreset="resetForm" -->
+            <!-- <van-field label="报修人学/工号" model-value="{{account}}" readonly/> -->
+            <!-- 故障机器号 -->
+            <van-field  name="seat" value="{{lst[0]}}" label="机器编号" placeholder="请输入故障机器号"  />
+            <!-- 故障位置 -->
+            <van-field  name="repair_building" value="{{lst[1]}}" label="实验楼" placeholder="请输入实验楼名称"  auto-focus />
+            <van-field  name="repair_no" value="{{lst[2]}}" label="实验室" placeholder="请输入实验室编号"/>
+            <!-- 故障类别 -->
+            <van-field  name="repair_prob_type" value="{{lst[3]}}" label="故障类别" placeholder="软件故障/硬件故障"/>
+            <!-- 问题概括 -->
+            <van-field   label="标题" value="{{lst[4]}}" name="repair_title" placeholder="请概括故障问题"/>
+            <!-- 问题详细描述 -->
+            <van-field
+                v-model="message"
+                rows="4"
+                autosize
+                label="故障问题详述"
+                type="textarea"
+                maxlength="50"
+                name="repair_description"
+                placeholder="输入故障问题详细描述  以便维修人员更快修好~"
+                value="{{lst[5]}}"
+                show-word-limit/>
+ <!-- 按钮 -->
+    <div style="margin: 16px; display: flex;">
+        <van-button  class="btn_form" size="large"  plain type="primary" form-type="submit">
+            提交
+        </van-button>
+        <van-button  class="btn_form" size="large"  plain type="warning" form-type="reset">
+            重置
+        </van-button>
+    <!-- </van-cell-group> -->
+    </div>
+            </form>
+        </view>
+        </van-tab>
+    </van-tabs>
+<!-- ====================================================== -->
+    </view>
+    <view class="footer" id="footer">
+    <van-sticky container="{{footer}}">
+            <image class="img" mode="widthFix" src="cloud://cloud1-9gt3f8sg3eb9877c.636c-cloud1-9gt3f8sg3eb9877c-1308751575/logo200px.png"></image>
+            <view class="text">- 实验室便捷管理平台 -</view>
+    </van-sticky>
+    </view>
+</scroll-view>
+
+
+<view style="height: 100rpx;">
+    <van-tabbar active="{{ activeTab }}" bind:change="tabClick">
+    <van-tabbar-item name="affair" icon="apps-o">事务</van-tabbar-item>
+    <van-tabbar-item name="myinfo" icon="user-o">我的</van-tabbar-item>
+</van-tabbar>
+</view>
+
+
+<!-- 预约弹出框 -->
+<van-popup show="{{ popshow }}" bind:close="onClose" duration="300" round="true" closeable="true"custom-style="width:70%;height:550rpx" close-icon="close" bind:close="onPopClose">
+		<view style="padding: 15rpx;">
+			<view style="margin-top: 50rpx;">
+				<van-steps steps="{{ steps }}" active="{{ active }}"
+			active-icon="success" />
+			</view>
+			<!-- 内容 -->
+			<view>
+				<!-- 选择时间 -->
+				<view wx:if="{{active==0}}">
+				<form bindsubmit="submit">
+					<van-cell-group>
+						<van-field name="date" value="{{date}}" center label="日期" title-width="3em" 
+						placeholder="请选择日期" is-link readonly bind:click-input="dateSelect">
+						</van-field>
+
+						<van-field name="time_s" value="{{time_s}}" center label="时间" placeholder="请选择时间段" is-link title-width="3em" readonly bind:click-input="timeSelect">
+						</van-field>
+
+                        <!-- 公共实验室只能预约单个位置 -->
+						<view wx:if="{{lab_type == 0}}">
+							<van-field name="seat" value="{{seat}}" center label="座位" placeholder="请选择座位号" is-link readonly title-width="3em"  bind:click-input="seatSelect">
+							</van-field>
+						</view>
+                        <input name="timeIndex" value="{{time}}" hidden/>
+                        <input name="no" value="{{no}}" hidden/>
+                        <input name="building" value="{{cbuild}}" hidden/>
+                        <input name="lab_type" value="{{lab_type}}" hidden/>
+					</van-cell-group>
+					<view class="submit_outer">
+						<van-button  type="primary" size="small" form-type="submit">提交</van-button>
+					</view>
+				</form>
+				</view>
+				<!-- 审核 -->
+				<view wx:if="{{active==1}}" class="sheet">
+					<view wx:if="{{checking}}">
+						<van-loading type="circular" size="56px" color="#065279" vertical>审核中</van-loading>
+					</view>
+					<view wx:if="{{!checking && !checkRes}}">
+						<van-icon name="warning-o" size="72px" color="#FF0000"/>
+						<view><text style="color: red;">预约失败！</text></view>
+					</view>
+				</view>
+				<!-- 预约成功 -->
+				<view wx:if="{{active==2}}" class="sheet">
+					<view>
+						<van-icon name="certificate" size="72px" color="#00DD00"/>
+						<view><text style="color:#00DD00;">预约成功！</text></view>
+					</view>
+				</view>
+			</view>
+	</view>
+</van-popup>
+<!-- 日期选择弹出框 -->
+<van-calendar show="{{datepop }}" bind:close="dateSelectClose" bind:confirm="dateSelectConfirm" 
+color="#00FFFF" type="single" min-date="{{min_date}}" max-date="{{max_date}}"
+/>
+<!-- 时间选择器 -->
+<van-popup show="{{timepop}}" custom-style="height: 500rpx;width:350rpx" round lock-scroll>
+	<van-picker columns="{{ columns }}" bind:confirm="onTimeChange" show-toolbar="true" bind:cancel="onTimeCancel" visible-item-count="5"/>
+</van-popup>
+<!-- 座位选择器 -->
+<van-popup show="{{seatpop}}" custom-style="height: 600rpx;width:300rpx" round lock-scroll>
+    <van-picker columns="{{ seatcol }}" bind:confirm="onSeatChange" bind:cancel="onSeatCancel" show-toolbar="true" visible-item-count="5"/>
+</van-popup>
+
+<van-toast id="van-toast" />

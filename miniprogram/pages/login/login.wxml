@@ -1,0 +1,30 @@
+<!--pages/login/login.wxml-->
+<view class="container">
+  <view class="login">
+
+    <!-- 图标logo -->
+    <view class="logo">
+      <image src="../../images/logo.png"></image>
+    </view>
+
+    <!-- 登录表单 -->
+    <view class="login-form">
+      <form bindsubmit="submitForm">
+        <input placeholder="请输入账号" name="account" auto-focu class="login-txt" />
+        <input type="text" password name="password" placeholder="请输入密码" class="login-txt" password="true" />
+        <view class="btn_group">
+          <button class="login-btn" form-type='submit'>登录</button>
+          <button class="login-btn" style="background-color: rgb(16, 247, 208); margin-top: 0rpx; margin-bottom: 20rpx;" bindtap="wxlogin">使用微信登录</button>
+        </view>
+        
+      </form>
+    </view>
+
+    <!-- 忘记密码、注册 -->
+    <view class="forget-reg">
+      <view hover-class="navigator-hover" bindtap="pageChange" data-choice="forget">忘记密码</view>
+      <view hover-class="navigator-hover" bindtap="pageChange" data-choice="reg">注册</view>
+    </view>
+  </view>
+</view>
+<van-toast id="van-toast" />

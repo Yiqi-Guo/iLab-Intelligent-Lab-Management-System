@@ -1,0 +1,7 @@
+/* pages/maintainer/maintainItemInfo/maintainItemInfo.wxss */
+.header{border-bottom:black solid 1px; background: #d4c8ae; height: 70rpx;text-align: center;line-height: 70rpx;}
+.myButton{padding:40rpx}
+.myButton2{
+    padding:30rpx;
+    width: 50%;
+}

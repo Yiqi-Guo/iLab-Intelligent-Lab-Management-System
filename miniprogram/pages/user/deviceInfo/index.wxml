@@ -1,0 +1,14 @@
+<!--pages/user/deviceInfo/index.wxml-->
+<view class="header">设备详情</view>
+
+<view style="margin-top: 30rpx;">
+<van-cell-group inset>
+  <van-cell title="实验楼" value="{{building}}" center="true"/>
+  <van-cell title="实验室号" value="{{no}}"/>
+  <van-cell title="实验台号" value="{{seat}}"/>
+  <van-cell title="设备类型" value="{{device_type}}"/>
+  <van-cell title="购买日期" value="{{buy_date}}"/>
+  <van-cell title="购买价格" value="{{price}}元"/>
+</van-cell-group>
+
+</view>

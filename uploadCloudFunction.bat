@@ -1,0 +1,1 @@
+"F:\微信web开发者工具\cli.bat" cloud functions deploy --e cloud1-9gt3f8sg3eb9877c --n quickstartFunctions --r --project "F:\WeChatMiniProgram\test" --report_first && "F:\微信web开发者工具\cli.bat" cloud functions deploy --e lowcode-1gjpyzi9b7041755 --n quickstartFunctions --r --project "F:\WeChatMiniProgram\test" --report

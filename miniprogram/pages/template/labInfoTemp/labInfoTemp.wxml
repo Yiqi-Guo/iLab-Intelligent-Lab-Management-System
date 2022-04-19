@@ -1,0 +1,25 @@
+<!--pages/userInfoTemp/userInfoTemp.wxml-->
+<template name="buildingInfo">
+	<view>
+	<view class="title">
+	<text>{{name}}</text>
+	</view>
+
+	<view class="divline"></view>
+	
+	<view style="padding: 3% 3% 0 3%;">
+		<text class="detail" style="color:darkgrey;font-family:cursive">{{description}}，现共有{{labs}}间实验室</text>
+	</view>
+	<view class="detail">
+		<view class="detailLeft">
+			<text class="detailT">地址:</text>
+			<text class="detailC">{{address}}</text>
+		</view>
+		<view class="detailRight">
+			<text class="detailT">联系电话:</text>
+			<text class="detailC">{{phone}}</text>
+		</view>
+	</view>
+	<view class="line"></view>
+</view>
+</template>

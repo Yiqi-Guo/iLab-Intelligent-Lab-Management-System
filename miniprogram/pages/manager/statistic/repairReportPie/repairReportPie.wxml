@@ -1,0 +1,4 @@
+<!--pages/manager/statistic/repairReportPie/repairReportPi.wxml-->
+<view class="mycontainer">
+  <ec-canvas id="mychart-dom-pie" canvas-id="mychart-pie" ec="{{ ec }}" force-use-old-canvas="true"></ec-canvas>
+</view>

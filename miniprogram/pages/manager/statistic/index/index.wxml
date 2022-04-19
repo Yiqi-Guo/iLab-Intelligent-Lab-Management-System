@@ -1,0 +1,20 @@
+<!--pages/manager/statistic/statistic.wxml-->
+<view class="header">数据统计</view>
+<view class="mycontainer">
+  <van-collapse accordion value="{{ activeName }}" bind:change="onChange">
+  <van-collapse-item title="用户预约情况" name="1">
+    <navigator class="statisticItem" url="../teaStuTimeBar/teaStuTimeBar">
+    教师及学生预约时间段统计
+    </navigator>
+  </van-collapse-item>
+  <van-collapse-item title="设备报修及维修情况" name="2">
+    <navigator  class="statisticItem" url="../repairReportPie/repairReportPie">
+    设备报修类型统计
+    </navigator>
+    <navigator  class="statisticItem" url="../repairEquipPie/repairEquipPie" >
+    不同种类设备故障次数统计
+    </navigator>
+  </van-collapse-item>
+</van-collapse>
+
+</view>

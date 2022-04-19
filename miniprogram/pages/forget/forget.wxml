@@ -1,0 +1,26 @@
+<!--pages/forget/forget.wxml-->
+
+<form bindsubmit="formSubmit">
+  <view class="content">
+    
+    <view class="hr"></view>
+    <view class="item">
+      <input type="text" name="account" placeholder="请输入账号" placeholder-class="holder" bindchange="accountChange" />
+    </view>
+
+    <view class="item">
+      <input type="text" name="username" placeholder="请输入用户姓名" placeholder-class="holder" bindchange="usernameChange"/>
+    </view>
+    <picker mode="selector" value="{{index}}" range="{{array}}" class="picker" bindchange="bindPickerChange">
+      身份：{{array[index]}}
+    </picker>
+
+    <view class="item">
+      <input type="safe-password" password placeholder="请设置新密码(6~20 位)" placeholder-class="holder" bindblur="pwdCheck"/>
+    </view>
+
+    <button class="btn" type="primary" form-type="submit">更新</button>
+
+  </view>
+</form>
+

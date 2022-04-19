@@ -1,0 +1,68 @@
+/* pages/student/myInfo/myInfo.wxss */
+page {
+	background-color: white;
+	padding-bottom: 60rpx;
+  }
+.mycontainer{
+padding: 0 26rpx;
+box-sizing: border-box;
+}
+
+.header{
+	border-bottom:black solid 1px; 
+	background: #aebfd4; 
+	height: 70rpx;
+	text-align: center;
+	line-height: 70rpx;
+}
+
+.info{
+padding: 10rpx;
+}
+.myFunc{
+	margin-top: 15rpx; 
+	width:100%; 
+}
+.btn_suggest{
+	margin-right: 4rpx;
+	margin-top: 6rpx;
+	width: fit-content;
+	height: fit-content;
+	font-size: 14px;
+	border: none;
+	background-color: white;
+	color: 	#DDDDDD;
+}
+/*模态框*/
+.modals-cancel {
+	position: absolute;
+	z-index: 1000;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	background-color: rgba(0, 0, 0, 0.5);
+  }
+  
+.bottom-dialog-body {
+position: absolute;
+z-index: 10001;
+bottom: 0;
+left: 0;
+right: 0;
+height: 350rpx;
+background-color: #fff;
+}
+
+/*动画前初始位置*/
+.bottom-pos {
+/* padding: 15rpx; */
+-webkit-transform: translateY(100%);
+transform: translateY(100%);
+}
+.bottom-pos input{
+margin: 15rpx;
+padding: 10rpx;
+border:1rpx solid #7e7e7e;
+}
+   

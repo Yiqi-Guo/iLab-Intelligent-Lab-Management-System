@@ -1,0 +1,76 @@
+<!--index.wxml-->
+<view class="banner">
+    <swiper indicator-dots="true" indicator-color="rgba(255,255,255,0.5)" indicator-active-color="#fff" circular="true" autoplay="true" interval="4000">
+        <swiper-item>
+            <image src="cloud://cloud1-9gt3f8sg3eb9877c.636c-cloud1-9gt3f8sg3eb9877c-1308751575/banner/banner1~2.png"></image>
+        </swiper-item>
+        <swiper-item>
+            <image src="cloud://cloud1-9gt3f8sg3eb9877c.636c-cloud1-9gt3f8sg3eb9877c-1308751575/banner/banner1~1.png"></image>
+        </swiper-item>
+        <swiper-item>
+            <image src="cloud://cloud1-9gt3f8sg3eb9877c.636c-cloud1-9gt3f8sg3eb9877c-1308751575/banner/banner1~3.png"></image>
+        </swiper-item>
+    </swiper>
+</view>
+<view class="functions">
+    <view class="funCon">
+        <view class="box" bindtap="maintenanceInfo" open-type="switchTab">
+            <image class="funIma" src="cloud://cloud1-9gt3f8sg3eb9877c.636c-cloud1-9gt3f8sg3eb9877c-1308751575/icon/报修.png"></image>
+            <view class="tag">查看报修</view>
+        </view>
+    </view>
+    <view class="funCon">
+        <view class="box" bindtap="maintenanceRec" open-type="switchTab">
+            <image class="funIma" src="cloud://cloud1-9gt3f8sg3eb9877c.636c-cloud1-9gt3f8sg3eb9877c-1308751575/icon/维修记录.png"></image>
+            <view class="tag">维修记录</view>
+        </view>
+    </view>
+    <view class="funCon">
+        <view class="box" bindtap="workAnalysis" open-type="switchTab">
+            <image class="funIma" src="cloud://cloud1-9gt3f8sg3eb9877c.636c-cloud1-9gt3f8sg3eb9877c-1308751575/icon/工作分析.png"></image>
+            <view class="tag">工作分析</view>
+        </view>
+    </view>
+</view>
+<view class="notice">
+    <view class="mycontainer">
+        <view class="pubTitle">
+            <view class="text">最新消息</view>
+        </view>
+        <view class="noticeList">
+            <van-notice-bar left-icon="volume-o" text="{{array[0]}}" mode="link" scrollable="true"/>
+            <view style="height: 2rpx;"></view>
+            <van-notice-bar left-icon="volume-o" text="{{array[1]}}" mode="link" />
+            <view style="height: 2rpx;"></view>
+            <van-notice-bar left-icon="volume-o" text="{{array[2]}}" mode="link" />
+        </view>
+    </view>
+</view>
+
+<view class="notice">
+    <view class="mycontainer">
+        <view class="pubTitle">
+            <view class="text">最新预约</view>
+        </view>
+        <view class="noticeList">
+            <van-notice-bar left-icon="volume-o" text="{{array[3]}}" mode="link" scrollable="true"/>
+            <view style="height: 2rpx;"></view>
+            <van-notice-bar left-icon="volume-o" text="{{array[4]}}" mode="link" />
+            <view style="height: 2rpx;"></view>
+            <van-notice-bar left-icon="volume-o" text="{{array[5]}}" mode="link" />
+        </view>
+    </view>
+</view>
+
+<view class="footer">
+    <image class="img" mode="widthFix" src="cloud://cloud1-9gt3f8sg3eb9877c.636c-cloud1-9gt3f8sg3eb9877c-1308751575/logo200px.png"></image>
+    <view class="text">- 实验室便捷管理平台 -</view>
+</view>
+
+<view>
+    <van-tabbar active="{{ active }}" bind:change="tabClick">
+    <van-tabbar-item name="affair" icon="apps-o">事务</van-tabbar-item>
+    <van-tabbar-item name="myinfo" icon="user-o">我的</van-tabbar-item>
+</van-tabbar>
+</view>
+<van-toast id="van-toast" />

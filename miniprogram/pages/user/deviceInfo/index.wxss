@@ -1,0 +1,7 @@
+/* pages/user/deviceInfo/index.wxss */
+.header{
+	border-bottom:black solid 1px; 
+	background: #aebfd4; 
+	height: 70rpx;text-align: center;
+	line-height: 70rpx;
+}

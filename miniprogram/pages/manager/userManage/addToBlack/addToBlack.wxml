@@ -1,0 +1,21 @@
+<!--pages/manager/userManage/addToBlack/addToBlack.wxml-->
+<view class="top"></view>
+<view class="content">
+	<view class="tips">
+		<text>移入黑名单</text>
+	</view>
+
+	<view>
+		<view class="session">
+			<view class="sessoin-tit">账号</view>
+			<input class="session-val" type="number" bindchange="bindchangeInput" id="account" value='{{inputContent.account}}' />
+		</view>
+		<view class="session">
+			<view class="sessoin-tit">原因</view>
+			<input class="session-val" name="workPalce" id="reason" bindchange="bindchangeInput" value='{{inputContent.reason}}' />
+		</view>
+		<button class="myBtn" bindtap="add" disabled="{{!checkRes||checkB}}">添	加</button>
+
+	</view>
+
+</view>

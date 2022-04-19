@@ -1,0 +1,6 @@
+/* pages/manager/statistic/statistic.wxss */
+.header{border-bottom:black solid 1px; background: #aebfd4; height: 70rpx;text-align: center;line-height: 70rpx;}
+.statisticItem{margin:10rpx}
+navigator:hover{color: rgb(0, 56, 161);}
+
+

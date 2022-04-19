@@ -1,0 +1,23 @@
+/* pages/manager/userManage/removeFromBlack/removeFromBlack.wxss */
+@import '../../../template/userInfoTemp/userInfoTemp.wxss';
+page {
+	background: #f7f7ff;
+}
+
+.top {
+	font-size: large;
+	width: 704rpx;
+	height: 60rpx;
+	margin-left: 21rpx;
+	position: relative;
+	margin-top: 40rpx;
+	text-align: center;
+}
+.blackUserInfo{
+	margin-left: 100rpx;
+	margin-right: 100rpx;
+}
+.text{
+	text-align: center;
+	font-size: medium;
+}

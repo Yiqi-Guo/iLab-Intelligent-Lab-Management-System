@@ -1,0 +1,43 @@
+<!--pages/maintainer/maintenanceInfo/maintenanceInfo.wxml-->
+<view class="header">报修查询</view>
+<view style="display: flex;">
+<!-- 导航栏 -->
+<van-sidebar active-key="{{ activeKey }}" bind:change="onChange">
+  <van-sidebar-item title="全部报修" badge="" show-zero="false"/>
+  <van-sidebar-item title="待维修" badge="" />
+  <van-sidebar-item title="已认领" badge=""  />
+  <van-sidebar-item title="审核中" badge="" />
+  <van-sidebar-item title="已维修"   badge="" />
+</van-sidebar>
+<!-- 维修条目 --> 
+<scroll-view scroll-y="true" style="height: 1300rpx;">
+    <view class="items" wx:if="{{item.maintainer_account==''||item.maintainer_account==account}}" wx:for="{{maintenanceList}}" wx:key="item" >
+    <!-- 先输出领域对口的 -->
+         <!--用bindtap传数据 给变量起名为data-xxx-->
+        <van-card wx:if="{{item.prob_type==field}}"
+            data-item='{{item}}'
+            bindtap="maintainItemInfo"
+            title="{{item.title}}"
+            desc="地点: {{item.building}} {{item.no}}"
+            thumb="{{item.thumb}}"
+            tag="擅长领域">
+            <!-- 
+            <view slot="tags">
+                 <text style="color: #dd7d00;">擅长领域</text>
+            </view> -->
+        </van-card>
+    </view>    
+    <view class="items" wx:for="{{maintenanceList}}" wx:key="item" >
+      <!-- 再输出其他的 -->
+      <van-card wx:if="{{item.prob_type!=field}}"
+      data-item='{{item}}'
+            bindtap="maintainItemInfo"
+            title="{{item.title}}"
+            desc="地点: {{item.building}} {{item.no}}"
+            thumb="{{item.thumb}}">
+        </van-card>
+    </view>
+</scroll-view>
+</view>
+                   
+ 

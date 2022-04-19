@@ -1,0 +1,29 @@
+<view class="top"></view>
+<view class="content">
+    <view class="tips">
+        <text>添加用户</text>
+    </view>
+
+    <view>
+        <view class="session">
+            <view class="sessoin-tit">账号</view>
+            <input class="session-val" type="number"  bindchange="bindchangeInput" id="account" value='{{inputContent.account}}'/>
+        </view>
+        <view class="session">
+            <view class="sessoin-tit">姓名</view>
+            <input class="session-val" name="workPalce" id="name" bindchange="bindchangeInput" value='{{inputContent.name}}'/>
+        </view>
+        <view class="session">
+            <view class="sessoin-tit">身份类型</view>
+            <picker id="class" class="session-picker" bindchange="bindPickerChange" value="{{index}}" range="{{array}}">
+                <view class="picker">
+                    {{array[index]}}
+                </view>
+            </picker>
+        </view>
+
+        <button class="myBtn" bindtap="add" disabled="{{!checkRes}}">添 加</button>
+
+    </view>
+
+</view>

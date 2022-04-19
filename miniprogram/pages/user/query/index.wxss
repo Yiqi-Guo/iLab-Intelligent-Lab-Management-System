@@ -1,0 +1,21 @@
+/* pages/user/query/index.wxss */
+.header{
+	border-bottom:black solid 1px; 
+	background: #aebfd4; 
+	height: 70rpx;text-align: center;
+	line-height: 70rpx;
+}
+.Recordeouter{
+	margin-top: 40rpx;
+}
+.btn_outer{
+	height: 100rpx;
+	display: flex;
+	padding-left: 200rpx;
+}
+.btn_input{
+	padding: 10rpx;
+	width: 100rpx;
+	height:60rpx;
+	text-align: center;
+}

@@ -1,0 +1,12 @@
+/* pages/maintainer/maintenanceInfo/maintenanceInfo.wxss */
+.header{border-bottom:black solid 1px; background: #d4c8ae; height: 70rpx;text-align: center;line-height: 70rpx;}
+.items{
+	margin: 15rpx;
+	height:fit-content;
+    width: 95%;
+    /* border-radius: 20rpx; */
+    /* border-color: rgb(247, 182, 97); */
+}
+scroll-view{
+    background-color: rgb(235, 235, 235);
+}

@@ -1,0 +1,100 @@
+{
+	"pages": [
+		"pages/login/login",
+		"pages/forget/forget",
+		"pages/register/register",
+		"pages/user/myInfo/myInfo",
+		"pages/user/index/index",
+		"pages/user/query/index",
+        "pages/user/deviceInfo/index",
+        
+        "pages/manager/index/index",
+        "pages/manager/myInfo/myInfo",
+        "pages/manager/userManage/main/main",
+        "pages/manager/statistic/index/index",
+        "pages/manager/statistic/teaStuTimeBar/teaStuTimeBar",
+        "pages/manager/statistic/repairEquipPie/repairEquipPie",
+        "pages/manager/statistic/repairReportPie/repairReportPie",
+        "pages/manager/userManage/addUser/addUser",
+        "pages/manager/userManage/updateUser/updateUser",
+        "pages/manager/userManage/deleteUser/deleteUser",
+        "pages/manager/userManage/addToBlack/addToBlack",
+        "pages/manager/userManage/removeFromBlack/removeFromBlack",
+
+        "pages/test/test",
+		"pages/maintainer/index/index",
+		"pages/maintainer/myInfo/myInfo",
+        "pages/maintainer/maintenanceInfo/maintenanceInfo",
+        "pages/maintainer/maintenanceRec/maintenanceRec",
+        "pages/maintainer/workAnalysis/workAnalysis",
+        "pages/maintainer/maintainItemInfo/maintainItemInfo"
+       
+        
+    ],
+    "window": {
+        "backgroundColor": "#F6F6F6",
+        "backgroundTextStyle": "light",
+        "navigationBarBackgroundColor": "#123456",
+        "navigationBarTitleText": "iLab",
+        "navigationBarTextStyle": "white"
+    },
+    "tabBar": {
+        "selectedColor": "#0000FF",
+        "list": [
+            {
+                "pagePath": "pages/manager/index/index",
+                "text": "首页",
+                "iconPath": "images/首页.png",
+                "selectedIconPath": "images/首页 深蓝.png"
+            },
+            {
+                "pagePath": "pages/manager/myInfo/myInfo",
+                "text": "个人信息",
+                "iconPath": "images/个人信息 (1).png",
+                "selectedIconPath": "images/个人信息 深蓝.png"
+            }
+        ]
+    },
+    "sitemapLocation": "sitemap.json",
+    "usingComponents": {
+        "van-datetime-picker": "@vant/weapp/datetime-picker/index",
+        "van-button": "@vant/weapp/button/index",
+        "van-slider": "@vant/weapp/slider/index",
+        "van-popup": "@vant/weapp/popup/index",
+        "van-row": "@vant/weapp/row/index",
+        "van-col": "@vant/weapp/col/index",
+        "van-calendar": "@vant/weapp/calendar/index",
+        "van-cell": "@vant/weapp/cell/index",
+        "van-cell-group": "@vant/weapp/cell-group/index",
+        "van-checkbox": "@vant/weapp/checkbox/index",
+        "van-checkbox-group": "@vant/weapp/checkbox-group/index",
+		"van-picker": "@vant/weapp/picker/index",
+		"van-toast": "@vant/weapp/toast/index",
+		"van-transition": "@vant/weapp/transition/index",
+		"van-image": "@vant/weapp/image/index",
+		"van-icon": "@vant/weapp/icon/index",
+		"van-tab": "@vant/weapp/tab/index",
+		"van-tabs": "@vant/weapp/tabs/index",
+		"van-tabbar": "@vant/weapp/tabbar/index",
+		"van-tabbar-item": "@vant/weapp/tabbar-item/index",
+		"van-sidebar": "@vant/weapp/sidebar/index",
+		"van-sidebar-item": "@vant/weapp/sidebar-item/index",
+		"van-card": "@vant/weapp/card/index",
+		"van-divider": "@vant/weapp/divider/index",
+		"van-stepper": "@vant/weapp/stepper/index",
+		"van-field": "@vant/weapp/field/index",
+		"van-steps": "@vant/weapp/steps/index",
+		"van-notify": "@vant/weapp/notify/index",
+        "van-dialog": "@vant/weapp/dialog/index",
+        "van-uploader": "@vant/weapp/uploader/index",
+        "van-dropdown-menu": "@vant/weapp/dropdown-menu/index",
+		"van-dropdown-item": "@vant/weapp/dropdown-item/index",
+		"van-switch": "@vant/weapp/switch/index",
+		"van-swipe-cell": "@vant/weapp/swipe-cell/index",
+		"van-empty": "@vant/weapp/empty/index",
+        "van-notice-bar": "@vant/weapp/notice-bar/index",
+        "van-collapse": "@vant/weapp/collapse/index",
+        "van-collapse-item": "@vant/weapp/collapse-item/index",
+        "van-tag": "@vant/weapp/tag/index"
+    }
+}

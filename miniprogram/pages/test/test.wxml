@@ -1,0 +1,8 @@
+
+<van-steps steps="{{ steps }}" active="{{ active }}"
+active-icon="success" />
+
+
+
+<button bindtap="last">上一步</button>
+<button bindtap="next" disabled="{{!nextState}}">下一步</button>

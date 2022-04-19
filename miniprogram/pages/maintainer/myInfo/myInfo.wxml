@@ -1,0 +1,56 @@
+<!--pages/maintainer/myInfo/myInfo.wxml-->
+<view class="header">个人信息</view>
+<view class="container">
+  <view class="info">
+    <van-image width="6rem" height="6rem" fit="contain"
+    src="{{avater}}" fit="cover" round="true" use-error-slot>
+    <text slot="error">加载失败</text>
+    </van-image>
+  </view>
+  <view>
+    <text>{{name}}</text>
+  </view>
+
+<view class="myFunc">
+  <view class="func">
+      <van-cell  bindtap="worklog" title="工作日志" icon="cloud://cloud1-9gt3f8sg3eb9877c.636c-cloud1-9gt3f8sg3eb9877c-1308751575/icon/工作日志.png" is-link clickable="true"/>
+
+      <van-cell  bindtap="showModal" title="修改密码" icon="cloud://cloud1-9gt3f8sg3eb9877c.636c-cloud1-9gt3f8sg3eb9877c-1308751575/icon/修改个人信息.png" is-link clickable="true"/>
+
+      <van-cell  bindtap="bindwx" title="绑定微信" icon="cloud://cloud1-9gt3f8sg3eb9877c.636c-cloud1-9gt3f8sg3eb9877c-1308751575/icon/绑定管理.png" is-link clickable="true"/>
+
+      <van-cell  bindtap="logout" title="退出登录" icon="cloud://cloud1-9gt3f8sg3eb9877c.636c-cloud1-9gt3f8sg3eb9877c-1308751575/icon/退出登录.png" is-link clickable="true"/>
+    </view>
+</view>
+</view>
+<button class="btn_suggest" open-type="feedback" >意见反馈</button>
+
+<view class="modals modals-bottom-dialog" hidden="{{hideModal}}">
+   <view class="modals-cancel" bindtap="hideModal"></view> <!-- 点击其他地方 -->
+  <view class="bottom-dialog-body bottom-pos" animation="{{animationData}}">
+    <form bindsubmit="formSubmit">
+    <!-- 注意表单input元素的是name -->
+      <input name="newPsd"  password="true" placeholder="请输入新密码" 	adjust-position="true"/>
+      <input name="reNewPsd"  password="true" placeholder="请再次输入新密码" adjust-position="true"/>
+
+      <van-row gutter="20">
+        <van-col span="12">      
+          <van-button type="primary" size="normal" form-type="submit" block="true">修改</van-button>
+        </van-col>
+        <van-col span="12">
+          <van-button type="primary" size="normal" bindtap="modalCancel" block="true" color="	#FF3333 ">取消</van-button>
+        </van-col>
+      </van-row>
+  </form>
+  </view>
+</view>
+<!-- vant Toast 提示组件 -->
+<van-toast id="van-toast" />
+
+
+<view>
+    <van-tabbar active="{{ active }}" bind:change="tabClick">
+    <van-tabbar-item name="affair" icon="apps-o">事务</van-tabbar-item>
+    <van-tabbar-item name="myinfo" icon="user-o">我的</van-tabbar-item>
+</van-tabbar>
+</view>

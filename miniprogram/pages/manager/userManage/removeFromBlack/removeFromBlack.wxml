@@ -1,0 +1,21 @@
+<!--pages/manager/userManage/removeFromBlack/removeFromBlack.wxml-->
+<import src="../../../template/userInfoTemp/userInfoTemp"/>
+<view>
+	<view class="top">
+		<text>黑名单</text>
+	</view>
+	<scroll-view>
+		<view wx:if="{{state}}">
+		<text class="text">暂无黑名单用户</text>
+	</view>
+	<view wx:else>
+		<view wx:for="{{blacklist}}" wx:key="index">
+			<view bindlongpress="remove" data-name="{{item.name}}" data-account="{{item.account}}">
+				<template is="blackInfoTemp" class="blackUserInfo"  data="{{...item}}" >
+				</template>
+			</view>
+		</view>
+	</view>
+	</scroll-view>
+</view>
+<van-toast id="van-toast"/>
