@@ -44,7 +44,7 @@
         "useCompilerPlugins": false,
         "ignoreUploadUnusedFiles": true
     },
-    "appid": "wx9b69e89d872e1ba4",
+    "appid": "wxYOUR_APPID",
     "projectname": "test",
     "libVersion": "2.23.4",
     "cloudfunctionTemplateRoot": "cloudfunctionTemplate",

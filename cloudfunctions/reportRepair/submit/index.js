@@ -8,8 +8,8 @@ const db=cloud.database();
 
 exports.main=async(event, context) =>{
     var info={};
-    let thumbb="cloud://cloud1-9gt3f8sg3eb9877c.636c-cloud1-9gt3f8sg3eb9877c-1308751575/icon/硬件.png";	//默认硬件故障
-    if(event.prob_type==="软件故障") {thumbb="cloud://cloud1-9gt3f8sg3eb9877c.636c-cloud1-9gt3f8sg3eb9877c-1308751575/icon/软件故障.png"};
+    let thumbb="cloud://YOUR_CLOUD_ENV_ID.YOUR_STORAGE_BUCKET_ID/icon/硬件.png";	//默认硬件故障
+    if(event.prob_type==="软件故障") {thumbb="cloud://YOUR_CLOUD_ENV_ID.YOUR_STORAGE_BUCKET_ID/icon/软件故障.png"};
 
     info.reportTime = db.serverDate();
     info.account=event.account;
