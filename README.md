@@ -1,3 +1,5 @@
+
+
 [中文](README.md) | [English](README_EN.md)
 
 # iLab 智能实验室管理平台
@@ -17,15 +19,11 @@ iLab 是面向高校实验室场景的微信小程序，基于微信云开发实
 
 ### Presentation 视频
 
-演示视频可以直接放在仓库根目录并命名为 `presentation.mp4`，仓库中存在该文件后即可使用：
-
 <div align="center">
   <video src="presentation.mp4" controls width="720">
     您的浏览器不支持 HTML5 视频。请查看 <a href="presentation.mp4">presentation.mp4</a>。
   </video>
 </div>
-
-也可以把视频上传到公开视频平台后，将上方源码或链接替换为平台提供的嵌入地址。
 
 ## 核心功能
 
