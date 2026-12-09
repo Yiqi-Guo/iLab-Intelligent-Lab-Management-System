@@ -160,3 +160,8 @@ Do not publish real accounts, passwords, or production data. Reset demo accounts
 ## Author and Source
 
 Course project created for the Program Design and Application course at University of Shanghai for Science and Technology.
+
+- Authors: Yiqi Guo, Xiaoqi Xiang, and Zongwen Li (joint work)
+- Advisor: Chunping Cao
+
+This project has been registered for computer software copyright in China (registration No. 2023SR0115288). The copyright is held by University of Shanghai for Science and Technology.
