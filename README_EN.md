@@ -164,4 +164,4 @@ Course project created for the Program Design and Application course at Universi
 - Authors: Yiqi Guo, Xiaoqi Xiang, and Zongwen Li (joint work)
 - Advisor: Chunping Cao
 
-This project has been registered for computer software copyright in China (registration No. 2023SR0115288). The copyright is held by University of Shanghai for Science and Technology.
+This project has been registered for computer software copyright in China (registration No. 2023SR0115288). The copyright is held by University of Shanghai for Science and Technology. This repository is provided for learning and portfolio purposes only and may not be used commercially without permission from the copyright holder.
