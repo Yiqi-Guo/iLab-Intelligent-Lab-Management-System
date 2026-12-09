@@ -17,15 +17,7 @@ If the QR code is no longer associated with an active Mini Program or cloud envi
 
 ### Presentation Video
 
-Place the demo video in the repository root as `presentation.mp4` to make it available here:
-
-<div align="center">
-  <video src="presentation.mp4" controls width="720">
-    Your browser does not support HTML5 video. Open <a href="presentation.mp4">presentation.mp4</a>.
-  </video>
-</div>
-
-Alternatively, upload the video to a public video platform and replace the source or link above with the platform embed URL.
+https://github.com/user-attachments/assets/d63450bf-a1eb-46e4-a33b-5c95ff95ee7d
 
 ## Core Features
 
