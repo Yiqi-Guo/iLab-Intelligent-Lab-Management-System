@@ -1,5 +1,7 @@
 
 
+
+
 [中文](README.md) | [English](README_EN.md)
 
 # iLab 智能实验室管理平台
@@ -15,15 +17,11 @@ iLab 是面向高校实验室场景的微信小程序，基于微信云开发实
   <img src="QRcode/ilab智能实验室管理平台小程序.jpg" alt="iLab 供测试的小程序二维码" width="240">
 </div>
 
+
 若二维码对应的云环境或小程序已失效，请参考下方部署步骤重新部署。
 
 ### Presentation 视频
-
-<div align="center">
-  <video src="presentation.mp4" controls width="720">
-    您的浏览器不支持 HTML5 视频。请查看 <a href="presentation.mp4">presentation.mp4</a>。
-  </video>
-</div>
+https://github.com/user-attachments/assets/d63450bf-a1eb-46e4-a33b-5c95ff95ee7d
 
 ## 核心功能
 
