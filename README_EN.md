@@ -2,7 +2,7 @@
 
 # iLab Intelligent Laboratory Management Platform
 
-iLab is a WeChat Mini Program for university laboratory management. Built on WeChat Cloud Development, it supports account management, laboratory and seat reservations, equipment lookup, check-in, repair reporting and maintenance, and operational statistics. It serves students, teachers, administrators, and maintenance staff.
+iLab is a WeChat Mini Program for university laboratory management. Built on WeChat Cloud Development, it supports account management, laboratory and seat reservations, equipment lookup, check-in, repair reporting and maintenance, and operational statistics. It serves four roles (students, teachers, administrators, and maintenance staff) and covers the complete laboratory usage workflow.
 
 > This is a course project. Demo accounts, data, and the original cloud environment are provided for learning and demonstration only and must not be used in production.
 
@@ -37,19 +37,19 @@ Alternatively, upload the video to a public video platform and replace the sourc
 ### Laboratory Reservations and Check-in
 - Browse buildings, laboratories, and equipment
 - Reserve an entire laboratory as a teacher or a seat as a student
-- View and cancel reservations, with scheduled status updates
-- Scan or look up equipment and check in to reservations
+- View reservation history, cancel reservations, and update expired reservation status
+- Scan QR codes to look up equipment and complete reservation check-in
 
 ### Administration
 - Create, update, delete, and search users
 - Manage blacklist entries
 - Review reservation, user, and repair statistics
-- Display usage and repair data with bar and pie charts
+- Display teacher/student usage time and repair data with bar and pie charts
 
 ### Repair and Maintenance
-- Submit repair reports
-- View pending work and receive maintenance recommendations
-- Claim tasks, update repair status, complete repairs, and review history
+- Users submit repair reports and upload or select related information
+- Maintenance staff view pending tasks and get smart recommendations on what to handle
+- Claim repairs, track status transitions, complete repairs, and query repair records
 
 ## Roles
 
@@ -73,12 +73,12 @@ Alternatively, upload the video to a public video platform and replace the sourc
 ```text
 iLab/
 ├── miniprogram/             # Mini Program frontend
-│   ├── pages/               # Login and role-specific pages
+│   ├── pages/               # Login, user, administrator, and maintenance pages
 │   ├── components/          # Business components
 │   ├── ec-canvas/           # ECharts canvas component
 │   └── miniprogram_npm/     # Built Vant Weapp dependencies
 ├── cloudfunctions/          # WeChat cloud functions
-│   ├── bindwx/              # OpenID and avatar binding
+│   ├── bindwx/              # WeChat OpenID and avatar binding
 │   ├── checkIn/             # Reservation check-in
 │   ├── reservation/         # Seat/lab reservation and cancellation
 │   ├── reportRepair/        # Repair report submission
@@ -87,7 +87,7 @@ iLab/
 │   └── userManage/          # User and blacklist management
 ├── QRcode/                  # Demo Mini Program QR code
 ├── project.config.json      # WeChat Developer Tools project configuration
-└── uploadCloudFunction.bat  # Example deployment script
+└── uploadCloudFunction.bat  # Example local cloud-function deployment script
 ```
 
 ## Cloud Database
@@ -152,10 +152,10 @@ Do not publish real accounts, passwords, or production data. Reset demo accounts
 
 - The current login flow and demo data use plaintext passwords and must not be used directly in production.
 - Several pages read cloud collections directly. Configure database permission rules according to user roles.
-- `project.config.json` contains a Mini Program AppID. Verify that no unrelated private configuration is published.
+- `project.config.json` may contain a Mini Program AppID. Verify that no unrelated private configuration is published.
 - The local paths, cloud environment IDs, and CLI path in `uploadCloudFunction.bat` are historical development settings and should not be run unchanged.
 - Scheduled status updates require a cloud trigger to be configured in the cloud console.
-- The WeChat Developer Tools and base library versions reflect the original course development period. Use the compatibility requirements of the current toolchain.
+- The WeChat Developer Tools and base library versions reflect the original course development period. Actual compatibility depends on the current version of WeChat Developer Tools.
 
 ## Recommended Improvements
 
@@ -165,6 +165,6 @@ Do not publish real accounts, passwords, or production data. Reset demo accounts
 - Database migration scripts and automated tests
 - Screenshots, demo videos, and reproducible seed data
 
-## Credits
+## Author and Source
 
 Course project created for the Program Design and Application course at University of Shanghai for Science and Technology.
