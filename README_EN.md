@@ -149,14 +149,6 @@ Do not publish real accounts, passwords, or production data. Reset demo accounts
 - Scheduled status updates require a cloud trigger to be configured in the cloud console.
 - The WeChat Developer Tools and base library versions reflect the original course development period. Actual compatibility depends on the current version of WeChat Developer Tools.
 
-## Recommended Improvements
-
-- Password hashing, authentication, role authorization, and secure database rules
-- Cloud-function input validation and unified error handling
-- Reservation concurrency control, transactions, and idempotency
-- Database migration scripts and automated tests
-- Screenshots, demo videos, and reproducible seed data
-
 ## Author and Source
 
 Course project created for the Program Design and Application course at University of Shanghai for Science and Technology.
